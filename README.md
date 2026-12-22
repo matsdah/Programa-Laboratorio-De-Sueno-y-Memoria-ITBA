@@ -1,8 +1,24 @@
 # Programa Open Source — Laboratorio de Sueño y Memoria ITBA
 
-Software libre para visualizar registros de polisomnografía (PSG),
-hacer o corregir el scoring de sueño y anotar eventos, con un módulo de análisis de
-bioseñales (PSD, complejidad, conectividad).
+Software libre y multiplataforma para trabajar con **polisomnografías**: visualizar
+las señales, clasificar las fases del sueño y analizar bioseñales, sin escribir código.
+
+![Señales con eventos anotados, espectro por bandas y tabla de potencias](docs/captura.png)
+
+*Captura con un registro sintético, sin datos de pacientes.*
+
+## Qué se puede hacer
+
+- **Abrir** registros EDF y BrainVision, y continuar un scoring existente.
+- **Clasificar** las fases del sueño a mano y marcar eventos sobre la señal.
+- **Pedir sugerencias** al clasificador automático de [YASA](https://github.com/raphaelvallat/yasa). Quedan aparte hasta que alguien las confirma.
+- **Analizar** la señal: filtros, ICA, impedancia, espectro, complejidad y conectividad.
+- **Exportar** el scoring, las anotaciones y un informe de sueño.
+
+Desarrollado con el Laboratorio de Sueño y Memoria del
+[Instituto Tecnológico de Buenos Aires (ITBA)](https://www.itba.edu.ar/).
+**No es un dispositivo médico:** las sugerencias automáticas no reemplazan el criterio
+de un profesional.
 
 ---
 
