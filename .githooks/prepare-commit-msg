@@ -28,7 +28,7 @@ esac
 # Un miembro por línea: login|nombre|email noreply de GitHub.
 MIEMBROS='matsdah|Mateo Andrioli|72310148+matsdah@users.noreply.github.com
 simonmarabi|Simón Marabi|81104288+simonmarabi@users.noreply.github.com
-DeZ7ro|Franco Pedretti|108698846+DeZ7ro@users.noreply.github.com'
+FranPedretti|Franco Pedretti|108698846+FranPedretti@users.noreply.github.com'
 
 minusculas() {
   printf '%s' "$1" | tr '[:upper:]' '[:lower:]'
